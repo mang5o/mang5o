@@ -39,6 +39,7 @@
 |------|---|---|---|---|---|
 |CKAD (Certified Kubernetes Application Developer)|Linux Foundation|2024.09.19|2026.09.18|<details><summary>Image</summary>![CKAD](./images/ckad-cert.png)</details>|`LF-lq68ihp7ee`|
 |CKA (Certified Kubernetes Administrator)|Linux Foundation|2025.10.12|2027.10.11|<details><summary>Image</summary>![CKA](./images/cka-cert.png)</details>|`LF-e6ctt19h8i`|
+
 You can verify the certification at [Linux Foundation Certification Verification](https://training.linuxfoundation.org/certification/verify/) by entering `Hwang` in the **Last Name** field.
 
 </div>
